@@ -1,0 +1,17 @@
+project:
+  name: "HealthBot 💊"
+  logo: "https://cdn-icons-png.flaticon.com/512/3774/3774299.png"  # Example healthcare icon
+
+theme:
+  light:
+    primary: "#10B981"       # Emerald green
+    background: "#F0FDF4"     # Soft green
+    text: "#22223B"
+    inputBackground: "#FFFFFF"
+    border: "#A7F3D0"
+  dark:
+    primary: "#22C55E"        # Lime green
+    background: "#1A1A2E"
+    text: "#F0FDF4"
+    inputBackground: "#22223B"
+    border: "#22C55E"
